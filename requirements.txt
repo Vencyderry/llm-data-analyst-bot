@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+pandas
+matplotlib
+openpyxl
+requests
